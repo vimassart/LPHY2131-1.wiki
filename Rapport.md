@@ -8,4 +8,7 @@
 
 ## Jour 2
 
+### Cross Section calculation : 
+By definition, 
+
 ## Jour 3
