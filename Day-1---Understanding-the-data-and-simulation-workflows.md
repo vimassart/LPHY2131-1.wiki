@@ -16,10 +16,10 @@ In this lab, we will inspect AOD files with the event display tool of CMS, then 
 
 In a fresh terminal, run the following:
 
-    cd  CMSSW_4_2_8/src/
+    cd  CMSSW_5_3_32/src/
     cmsenv
-    cmsShow root://eospublic.cern.ch//eos/opendata/cms/Run2010B/Electron/AOD/Apr21ReReco-v1/0000/000E4FCB-596E-E011-A0BB-00304867BF18.root
-    cmsShow root://eospublic.cern.ch//eos/opendata/cms/Run2010B/Mu/AOD/Apr21ReReco-v1/0004/E6DE30D7-7071-E011-AC18-E0CB4E1A1177.root 
+    cmsShow root://eospublic.cern.ch//eos/opendata/cms/Run2011A/DoubleElectron/AOD/12Oct2013-v1/20000/0014CE62-9C3E-E311-8FCC-00261894389F.root
+    cmsShow root://eospublic.cern.ch//eos/opendata/cms/Run2011/DoubleMu/AOD/12Oct2013-v1/20000/045CCED6-033F-E311-9E93-003048678F74.root
 
 1. What kind of events do you see?
 2. Do you see electrons or muons?
@@ -30,7 +30,7 @@ In a fresh terminal, run the following:
 The data directory contains a sample of type "PAT". It contains some
 preprocessed events, similar to the AOD just visualized, but filtered and slimmed down (only the high-level info). We will process it and create a ntuple with the information relevant for this lab.
 
-    cd LPHY2131/WeakBosonsAnalyzer
+    cd Labo/WeakBosonsAnalyzer
 
 Take some time to look at the code in src/WeakBosonsAnalyzer.cc
 This analysis code accesses the information in the PAT (using the CMS library) and create a simple file that can be read by the ROOT standalone software.
@@ -40,7 +40,7 @@ To run the code on few events:
     cd test
     vi weakBosonsAnalyzer_cfg.py
 
-Change the input to point to the file you want to read. The files in data contain 10k events each. You can run on the whole file by setting the number of events to "-1". Then run the code:
+Change the input to point to the file you want to read. The files in data contain  events each. You can run on the whole file by setting the number of events to "-1". Then run the code:
 
     cmsRun weakBosonsAnalyzer_cfg.py
 
