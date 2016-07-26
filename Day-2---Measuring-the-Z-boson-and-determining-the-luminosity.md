@@ -150,4 +150,5 @@ That script performs the following actions:
 - Does a fit of the data with a Voigt function
 - Displays Data, MC and the fit in a relatively nice way.
 
+Note : Write down the scale factor given by de Zyield.C and modify the makeplot.C script with the correct scale factor.
 Note that the script does not display the background contribution (if any).
