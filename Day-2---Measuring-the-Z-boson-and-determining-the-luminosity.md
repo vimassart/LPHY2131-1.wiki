@@ -78,7 +78,7 @@ N_Z = sigma * L * efficiency = N_data * Purity
 
 For this, we have of course to assume that the efficiency in data and simulations are the same.
 * the cross-section is given by MadGraph and can be found in the MadGraph folder where you produced the MC sample: MG5_aMC_v2_3_3/ppNeutralCurrents/crossx.html
-* the efficiency is given by the number of MC events passing your cuts divided by the number of generated events (10000)
+* the efficiency is given by the number of MC events passing your cuts divided by the number of generated events (100000)
 * N_data, Purity, and N_Z (the product of the two) are given by the`Zyield.C` script.
 
 Good to know: we run on a subset of the 2010 data. The total luminosity for 2010 was 41.47/pb.
