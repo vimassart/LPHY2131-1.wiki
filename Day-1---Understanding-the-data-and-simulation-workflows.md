@@ -109,10 +109,10 @@ Finally, we will unzip the results:
 
 You just generated MC events, with sets of particles as they would emerge from the collisions. The next step is to emulate the detector response. We use for that Delphes, a standalone public tool that emulates a simplified version of the CMS detector.
 
-    cd ../Delphes-3.3.0
+    cd ../Delphes-3.3.2
     cp ~/LPHY2131/analysis/delphes_card_CMS_mod.tcl cards/
-    ./DelphesSTDHEP cards/delphes_card_CMS_mod.tcl ppChargedCurrents.root ../MG5_aMC_v2_3_3/ppChargedCurrents/Events/run_01/tag_1_pythia_events.hep
-    ./DelphesSTDHEP cards/delphes_card_CMS_mod.tcl ppNeutralCurrents.root ../MG5_aMC_v2_3_3/ppNeutralCurrents/Events/run_01/tag_1_pythia_events.hep
+    ./DelphesSTDHEP cards/delphes_card_CMS_mod.tcl ppChargedCurrents.root ../MG5_aMC_v2_4_2/ppChargedCurrents/Events/run_01/tag_1_pythia_events.hep
+    ./DelphesSTDHEP cards/delphes_card_CMS_mod.tcl ppNeutralCurrents.root ../MG5_aMC_v2_4_2/ppNeutralCurrents/Events/run_01/tag_1_pythia_events.hep
 
 ## Visualizing the events
 
