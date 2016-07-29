@@ -78,7 +78,7 @@ For this, we have of course to assume that the efficiency in data and simulation
 * the luminosity is the one obtained on day 2.
 
 How does the cross-section obtained that way compare to the value obtained from MadGraph?
-That one can be found on that local link: file:///home/cms-opendata/MG5_aMC_v2_3_3/ppChargedCurrents/crossx.html
+That one can be found on that local link: file:///home/cms-opendata/MG5_aMC_v2_4_2/ppChargedCurrents/crossx.html
 
 # Other studies
 
